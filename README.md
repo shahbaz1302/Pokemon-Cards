@@ -1,12 +1,24 @@
-# React + Vite
+# 🎴 Pokémon Cards App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Pokémon Cards** is a mini React project that displays a list of Pokémon fetched from a public API. It fetches summary data for all Pokémon and then retrieves and displays detailed stats for each Pokémon dynamically.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- 🐾 Fetch Pokémon data from a public API  
+- 📄 View each Pokémon’s detailed stats on the card  
+- 🔄 Dynamically fetch data for individual Pokémon  
+- ⚛️ Built with reusable React components  
+- 📱 Fully **responsive UI**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+- **React.js**
+- **Axios / Fetch API**
+- **JavaScript (ES6+)**
+- **CSS / Responsive Design**
+
+---
